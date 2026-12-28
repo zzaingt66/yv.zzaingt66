@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IAgent — Automatización Inteligente por WhatsApp</title>
+  <meta name="description" content="Plataforma de agentes de IA para WhatsApp Business con seguridad multicapa, memoria contextual y atención humana en vivo." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #059669;
+      --accent-soft: #ecfdf5;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+    }
+    header .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      margin-left: 20px;
+    }
+    nav a:hover { color: var(--accent); }
+    .hero {
+      padding: 68px 0 48px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.85rem);
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.08rem;
+      max-width: 620px;
+      margin: 0 auto 28px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+    }
+    .btn:hover { background: #047857; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin: 28px 0 56px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .card h3 { font-size: 1.02rem; margin-bottom: 8px; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .contact {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 56px;
+      text-align: center;
+    }
+    .contact h2 { font-size: 1.25rem; margin-bottom: 10px; }
+    .contact p { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 36px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="brand" href="./index.html"><span class="dot"></span>IAgent</a>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+        <a href="./privacy.html">Privacidad</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">WhatsApp Business Platform</span>
+      <h1>Atención y automatización inteligente para tu negocio</h1>
+      <p>
+        IAgent ayuda a negocios de cualquier sector a atender clientes en WhatsApp
+        con respuestas contextuales, gestión de pedidos y citas, y control humano en vivo.
+      </p>
+      <a class="btn" href="#contacto">Solicitar información</a>
+    </section>
+
+    <section id="servicios" class="grid">
+      <div class="card">
+        <h3>Catálogo, Pedidos y Citas</h3>
+        <p>Respuestas precisas basadas en tu información real, con confirmación segura antes de cada acción.</p>
+      </div>
+      <div class="card">
+        <h3>Seguridad y Control de Uso</h3>
+        <p>Protección contra abusos, límites configurables y aislamiento estricto de datos por negocio.</p>
+      </div>
+      <div class="card">
+        <h3>Atención Humana en Vivo</h3>
+        <p>Derivación inmediata a tu equipo en cualquier momento, manteniendo el historial de la conversación.</p>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact">
+      <h2>Contacto y Soporte</h2>
+      <p>
+        Desarrollado por <strong>zzaingt66</strong>.<br />
+        Para soporte o consultas comerciales escríbenos a través de nuestros canales oficiales
+        o en GitHub: <a href="https://github.com/zzaingt66/yv.zzaingt66" style="color:#059669;">github.com/zzaingt66/yv.zzaingt66</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 IAgent (zzaingt66). Todos los derechos reservados. ·
+      <a href="./privacy.html">Política de Privacidad</a>
+    </div>
+  </footer>
+</body>
+</html>
